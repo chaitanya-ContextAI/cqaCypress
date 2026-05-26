@@ -1,0 +1,7 @@
+{
+  "baseUrl": "https://opensource-demo.orangehrmlive.com",
+  "adminUser": "Admin",
+  "adminPassword": "admin123",
+  "apiUrl": "https://opensource-demo.orangehrmlive.com/web/index.php/api/v2",
+  "env": "staging"
+}

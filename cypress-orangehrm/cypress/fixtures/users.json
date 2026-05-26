@@ -1,0 +1,20 @@
+{
+  "admin": {
+    "username": "Admin",
+    "password": "admin123",
+    "role": "Admin",
+    "fullName": "Admin Admin"
+  },
+  "supervisor": {
+    "username": "supervisor1",
+    "password": "supervisor123",
+    "role": "ESS",
+    "fullName": "John Smith"
+  },
+  "employee": {
+    "username": "employee1",
+    "password": "employee123",
+    "role": "ESS",
+    "fullName": "Jane Doe"
+  }
+}

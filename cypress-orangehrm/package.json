@@ -1,0 +1,33 @@
+{
+  "name": "orangehrm-cypress-framework",
+  "version": "1.0.0",
+  "description": "Cypress E2E Test Automation Framework for OrangeHRM",
+  "author": "QA Automation Team",
+  "license": "MIT",
+  "scripts": {
+    "cy:open": "cypress open",
+    "cy:run": "cypress run",
+    "cy:run:chrome": "cypress run --browser chrome",
+    "cy:run:firefox": "cypress run --browser firefox",
+    "cy:run:headed": "cypress run --headed",
+    "cy:run:smoke": "cypress run --env tags=@smoke",
+    "cy:run:regression": "cypress run --env tags=@regression",
+    "cy:run:auth": "cypress run --spec 'cypress/e2e/auth/**/*.cy.js'",
+    "cy:run:employees": "cypress run --spec 'cypress/e2e/employees/**/*.cy.js'",
+    "cy:run:leave": "cypress run --spec 'cypress/e2e/leave/**/*.cy.js'",
+    "cy:report": "node scripts/generate-report.js",
+    "pretest": "node scripts/check-env.js",
+    "lint": "eslint cypress/**/*.js"
+  },
+  "dependencies": {},
+  "devDependencies": {
+    "cypress": "^13.6.0",
+    "@faker-js/faker": "^8.3.1",
+    "cypress-mochawesome-reporter": "^3.8.0",
+    "mochawesome-merge": "^4.3.0",
+    "mochawesome-report-generator": "^6.2.0",
+    "eslint": "^8.55.0",
+    "eslint-plugin-cypress": "^2.15.1",
+    "dotenv": "^16.3.1"
+  }
+}

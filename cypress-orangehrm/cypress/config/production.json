@@ -1,0 +1,7 @@
+{
+  "baseUrl": "https://your-production-orangehrm.com",
+  "adminUser": "${PROD_ADMIN_USER}",
+  "adminPassword": "${PROD_ADMIN_PASSWORD}",
+  "apiUrl": "https://your-production-orangehrm.com/web/index.php/api/v2",
+  "env": "production"
+}

@@ -1,0 +1,31 @@
+{
+  "newEmployee": {
+    "firstName": "Michael",
+    "middleName": "James",
+    "lastName": "Thompson",
+    "employeeId": "EMP-00099",
+    "jobTitle": "Software Engineer",
+    "department": "Engineering",
+    "location": "New York",
+    "workEmail": "m.thompson@orangehrm-test.local"
+  },
+  "existingEmployee": {
+    "firstName": "Admin",
+    "lastName": "Admin",
+    "employeeId": "0001"
+  },
+  "leaveApplications": [
+    {
+      "leaveType": "Annual Leave",
+      "fromDate": "2024-12-26",
+      "toDate": "2024-12-27",
+      "comment": "Year-end break"
+    },
+    {
+      "leaveType": "Medical Leave",
+      "fromDate": "2025-01-15",
+      "toDate": "2025-01-15",
+      "comment": "Doctor's appointment"
+    }
+  ]
+}
